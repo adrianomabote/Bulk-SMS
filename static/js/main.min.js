@@ -214,7 +214,7 @@ function showPopUp() {
         } else {
             texto = `
                 🤑 Parabéns! Você ganhou <b>${valorPremio} Meticais!</b><br><br>
-                Para receber, registre-se na plataforma clicando no botão abaixo e <b>deposite 10 ou 20 Meticais</b> para que possamos confirmar seu número e enviar o valor.<br><br>
+                Para receber, registre-se na plataforma clicando no botão abaixo e <b>deposite 20 ou mesmo 1 Metical</b> para que possamos confirmar seu número e enviar o valor.<br><br>
                 ⚠️ <b>O prêmio só será entregue para quem criar uma nova conta na plataforma.</b><br>
                 Se já possui uma conta, é necessário criar uma nova para receber o valor na sua carteira móvel!
             `;
@@ -311,7 +311,7 @@ function voltarParaParabens() {
     document.getElementById('resultDialog').style.display = 'none';
     document.getElementById('popupText').innerHTML = `
         🤑 Parabéns! Você ganhou <b>${(window.premioAtual || 5000).toLocaleString('pt-BR')} Meticais!</b><br><br>
-        Para receber, registre-se na plataforma clicando no botão abaixo e <b>deposite 10 ou 20 Meticais</b> para que possamos confirmar seu número e enviar o valor.<br><br>
+        Para receber, registre-se na plataforma clicando no botão abaixo e <b>deposite 20 ou mesmo 1 Metical</b> para que possamos confirmar seu número e enviar o valor.<br><br>
         ⚠️ <b>O prêmio só será entregue para quem criar uma nova conta na plataforma.</b><br>
         Se já possui uma conta, é necessário criar uma nova para receber o valor na sua carteira móvel!
     `;
