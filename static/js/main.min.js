@@ -232,8 +232,7 @@ function showPopUp() {
             texto = `
                 🤑 Parabéns! Você ganhou <b>${valorPremio} Meticais!</b><br><br>
                 Para receber, registre-se na plataforma clicando no botão abaixo e <b>deposite 20 ou mesmo 1 Metical</b> para que possamos confirmar seu número e enviar o valor.<br><br>
-                ⚠️ <b>O prêmio só será entregue para quem criar uma nova conta na plataforma.</b><br>
-                Se já possui uma conta, é necessário criar uma nova para receber o valor na sua carteira móvel!
+                ⚠️ <b>O prêmio só será entregue após concluir as instruções indicadas acima.</b>
             `;
             botaoGirar.style.display = "none";
             botaoRegistro.style.display = "inline-block";
@@ -329,8 +328,7 @@ function voltarParaParabens() {
     document.getElementById('popupText').innerHTML = `
         🤑 Parabéns! Você ganhou <b>${(window.premioAtual || 5000).toLocaleString('pt-BR')} Meticais!</b><br><br>
         Para receber, registre-se na plataforma clicando no botão abaixo e <b>deposite 20 ou mesmo 1 Metical</b> para que possamos confirmar seu número e enviar o valor.<br><br>
-        ⚠️ <b>O prêmio só será entregue para quem criar uma nova conta na plataforma.</b><br>
-        Se já possui uma conta, é necessário criar uma nova para receber o valor na sua carteira móvel!
+        ⚠️ <b>O prêmio só será entregue após concluir as instruções indicadas acima.</b>
     `;
     document.getElementById('girarNovamente').style.display = 'none';
     document.getElementById('popupButton').style.display = 'inline-block';
