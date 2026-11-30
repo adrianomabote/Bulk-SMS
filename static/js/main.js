@@ -120,20 +120,37 @@ function playVictorySound() {
 }
 
 // Iniciar countdown
+let countdownTimer = null;
 function startCountdown() {
+    if (countdownTimer) {
+        clearInterval(countdownTimer);
+    }
     let timeLeft = 120;
-    
-    const timer = setInterval(() => {
+
+    function updateDisplay() {
         const minutes = Math.floor(timeLeft / 60);
         const seconds = timeLeft % 60;
-        
-        document.getElementById('minutes').textContent = String(minutes).padStart(2, '0');
-        document.getElementById('seconds').textContent = String(seconds).padStart(2, '0');
-        
+        const minStr = String(minutes).padStart(2, '0');
+        const secStr = String(seconds).padStart(2, '0');
+
+        const minEl = document.getElementById('minutes');
+        const secEl = document.getElementById('seconds');
+        const inlineEl = document.getElementById('inlineTimer');
+
+        if (minEl) minEl.textContent = minStr;
+        if (secEl) secEl.textContent = secStr;
+        if (inlineEl) inlineEl.textContent = `${minStr}:${secStr}`;
+    }
+
+    updateDisplay();
+
+    countdownTimer = setInterval(() => {
         if (timeLeft <= 0) {
-            clearInterval(timer);
+            timeLeft = 120;
+        } else {
+            timeLeft--;
         }
-        timeLeft--;
+        updateDisplay();
     }, 1000);
 }
 
@@ -369,7 +386,4 @@ document.addEventListener('DOMContentLoaded', function() {
             updateDots(activeIndex);
         });
     }
-    
-    habilitarBotao();
-    startCountdown();
 });

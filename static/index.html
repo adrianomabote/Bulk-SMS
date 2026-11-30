@@ -66,7 +66,9 @@
     <!-- Cabeçalho -->
     <section class="header-section">
         <div class="container">
-            <p class="intro-text">Tens 2 tentativas grátis para girar a roleta. Não custa nada, clique no botão girar!</p>
+            <div class="intro-banner">
+                <p class="intro-text">Você tem <strong>2 tentativas gratuitas</strong> para girar a roleta. A participação é 100% grátis — clique em <strong>GIRAR</strong> e concorra agora!</p>
+            </div>
         </div>
     </section>
 
@@ -90,15 +92,18 @@
     <!-- Timer -->
     <section class="timer-section">
         <div class="container">
-            <p class="timer-text">⏳ <em>Você tem 01:59 para girar e garantir sua chance gratuita!</em></p>
-            <div class="countdown" id="countdown">
-                <div class="countdown-item">
-                    <span id="minutes">02</span>
-                    <label>Minutos</label>
-                </div>
-                <div class="countdown-item">
-                    <span id="seconds">00</span>
-                    <label>Segundos</label>
+            <div class="timer-card">
+                <p class="timer-text">⏳ Tempo restante: você tem <strong id="inlineTimer">02:00</strong> para girar e garantir sua chance gratuita!</p>
+                <div class="countdown" id="countdown">
+                    <div class="countdown-item">
+                        <span id="minutes">02</span>
+                        <label>Minutos</label>
+                    </div>
+                    <div class="countdown-separator">:</div>
+                    <div class="countdown-item">
+                        <span id="seconds">00</span>
+                        <label>Segundos</label>
+                    </div>
                 </div>
             </div>
         </div>
