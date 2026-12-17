@@ -6,6 +6,18 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
     <meta name="description" content="Roleta da Sorte - Gire e ganhe prêmios">
     <title>Roleta da Sorte</title>
+    <script src="/static/js/config.js"></script>
+    <script>
+        (function () {
+            var params = new URLSearchParams(window.location.search);
+            var telaParam = params.get('tela');
+            var ativa = telaParam === '2' || (telaParam !== '1' && window.SITE_CONFIG && window.SITE_CONFIG.tela2Ativa);
+            if (ativa) {
+                document.documentElement.style.display = 'none';
+                window.location.replace('/static/tela2.html');
+            }
+        })();
+    </script>
     <link rel="stylesheet" href="/static/css/style.min.css">
     <meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate">
     <meta http-equiv="Pragma" content="no-cache">

@@ -8,6 +8,11 @@ def index():
     """Serve the roulette wheel game"""
     return send_from_directory('static', 'index.html')
 
+@app.route('/tela2')
+def tela2():
+    """Serve second loading screen"""
+    return send_from_directory('static', 'tela2.html')
+
 @app.route('/api/health', methods=['GET'])
 def health():
     """Health check endpoint"""
